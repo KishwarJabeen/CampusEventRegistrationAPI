@@ -60,7 +60,6 @@ Install-Package Swashbuckle.AspNetCore.SwaggerUI -Version 6.6.2
 
 Install-Package Swashbuckle.AspNetCore -Version 6.6.2 -ProjectName CampusEventRegistrationAPI
 
-
 ```
 
 ### Completion Checklist
