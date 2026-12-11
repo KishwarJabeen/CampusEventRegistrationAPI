@@ -55,6 +55,10 @@ Install-Package Microsoft.EntityFrameworkCore.Tools -Version 9.0.0
 Install-Package Microsoft.EntityFrameworkCore.Design -Version 9.0.0
 
 Install-Package Swashbuckle.AspNetCore
+
+Install-Package Swashbuckle.AspNetCore.SwaggerUI -Version 6.6.2
+
+
 ```
 
 ### Completion Checklist
