@@ -53,6 +53,8 @@ Install-Package Microsoft.EntityFrameworkCore.SqlServer -Version 9.0.0
 Install-Package Microsoft.EntityFrameworkCore.Tools -Version 9.0.0
 
 Install-Package Microsoft.EntityFrameworkCore.Design -Version 9.0.0
+
+Install-Package Swashbuckle.AspNetCore
 ```
 
 ### Completion Checklist
